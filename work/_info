@@ -1,0 +1,188 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+R0
+R1
+!s12c _opt
+R1
+!s11f vlog 2024.1 2024.02, Feb  1 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 dC:/Alishbas folder/Practice/Decoder
+T_opt
+!s110 1798629269
+V8z3`eC1hM`2mhjSUc<bhV2
+Z3 04 15 4 work decoder4to16_tb fast 0
+=1-54e1adf170d6-6b34e794-fc-4094
+R1
+Z4 !s12f OEM100
+Z5 !s12b OEM100
+Z6 !s124 OEM100
+o-quiet -auto_acc_if_foreign -work work
+Z7 tCvgOpt 0
+n@_opt
+Z8 OL;O;2024.1;79
+R2
+T_opt1
+!s110 1798630234
+VQlG9IN@nQa>?3Z]@FW]JH0
+R3
+=1-54e1adf170d6-6b34eb5a-49-2944
+R1
+R4
+R5
+R6
+o-quiet -auto_acc_if_foreign -work work +acc
+R7
+n@_opt1
+R8
+vdecoder2to4
+2C:/Alishbas folder/Practice/Decoder/decoder2to4.v
+!s110 1798630227
+!i10b 1
+!s100 UQUCSaUGg>@:TN9>`kEaH1
+I<lOcIz@EAkaI`kmj^Ugh31
+R2
+w1798630216
+8C:/Alishbas folder/Practice/Decoder/decoder2to4.v
+FC:/Alishbas folder/Practice/Decoder/decoder2to4.v
+!i122 29
+L0 1 11
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2024.1;79
+r1
+!s85 0
+31
+!s108 1798630227.000000
+!s107 C:/Alishbas folder/Practice/Decoder/decoder2to4.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Alishbas folder/Practice/Decoder/decoder2to4.v|
+!i113 0
+Z11 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R7
+vdecoder2to4_tb
+2C:/Alishbas folder/Practice/Decoder/decoder2to4_tb.sv
+Z12 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z13 !s110 1798630228
+!i10b 1
+!s100 J0Fj3C`TIimEVWRV@zR^N2
+I?9GX4`J6X3GV`oG=`55A42
+S1
+R2
+w1797858780
+8C:/Alishbas folder/Practice/Decoder/decoder2to4_tb.sv
+FC:/Alishbas folder/Practice/Decoder/decoder2to4_tb.sv
+!i122 30
+L0 1 42
+R9
+R10
+r1
+!s85 0
+31
+Z14 !s108 1798630228.000000
+!s107 C:/Alishbas folder/Practice/Decoder/decoder2to4_tb.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Alishbas folder/Practice/Decoder/decoder2to4_tb.sv|
+!i113 0
+Z15 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R7
+vdecoder3to8
+2C:/Alishbas folder/Practice/Decoder/decoder3to8.v
+R13
+!i10b 1
+!s100 bb`if9h2;][7ML_Y0n2PX3
+IiHjeX3]AX?A_c6QXkl<V93
+R2
+w1798629501
+8C:/Alishbas folder/Practice/Decoder/decoder3to8.v
+FC:/Alishbas folder/Practice/Decoder/decoder3to8.v
+!i122 31
+L0 1 9
+R9
+R10
+r1
+!s85 0
+31
+R14
+!s107 C:/Alishbas folder/Practice/Decoder/decoder3to8.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Alishbas folder/Practice/Decoder/decoder3to8.v|
+!i113 0
+R11
+R7
+vdecoder3to8_tb
+2C:/Alishbas folder/Practice/Decoder/decoder3to8_tb.sv
+R12
+R13
+!i10b 1
+!s100 3Xo7k7[m2Xe=>EU[?_d3Z1
+IBG5FZW<mb[WLcc]N;JcFm1
+S1
+R2
+w1798389490
+8C:/Alishbas folder/Practice/Decoder/decoder3to8_tb.sv
+FC:/Alishbas folder/Practice/Decoder/decoder3to8_tb.sv
+!i122 32
+L0 1 41
+R9
+R10
+r1
+!s85 0
+31
+R14
+!s107 C:/Alishbas folder/Practice/Decoder/decoder3to8_tb.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Alishbas folder/Practice/Decoder/decoder3to8_tb.sv|
+!i113 0
+R15
+R7
+vdecoder4to16
+2C:/Alishbas folder/Practice/Decoder/decoder4to16.v
+R13
+!i10b 1
+!s100 YRj:`noHJBW6i3faLdNl@3
+Im1OIbEQhcSQWjhE0WhOO_2
+R2
+w1798399002
+8C:/Alishbas folder/Practice/Decoder/decoder4to16.v
+FC:/Alishbas folder/Practice/Decoder/decoder4to16.v
+!i122 33
+L0 1 15
+R9
+R10
+r1
+!s85 0
+31
+R14
+!s107 C:/Alishbas folder/Practice/Decoder/decoder4to16.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Alishbas folder/Practice/Decoder/decoder4to16.v|
+!i113 0
+R11
+R7
+vdecoder4to16_tb
+2C:/Alishbas folder/Practice/Decoder/decoder4to16_tb.sv
+R12
+R13
+!i10b 1
+!s100 l9EKSHgz?eSBN8X=XKAT?0
+I=HPkObUM;Ce?>b?aD^U?W0
+S1
+R2
+w1798541232
+8C:/Alishbas folder/Practice/Decoder/decoder4to16_tb.sv
+FC:/Alishbas folder/Practice/Decoder/decoder4to16_tb.sv
+!i122 34
+L0 1 57
+R9
+R10
+r1
+!s85 0
+31
+R14
+!s107 C:/Alishbas folder/Practice/Decoder/decoder4to16_tb.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Alishbas folder/Practice/Decoder/decoder4to16_tb.sv|
+!i113 0
+R15
+R7

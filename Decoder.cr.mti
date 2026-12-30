@@ -1,0 +1,36 @@
+{C:/Alishbas folder/Practice/Decoder/decoder2to4_tb.sv} {1 {vlog -work work -vopt -sv -stats=none {C:/Alishbas folder/Practice/Decoder/decoder2to4_tb.sv}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module decoder2to4_tb
+
+Top level modules:
+	decoder2to4_tb
+
+} {} {}} {C:/Alishbas folder/Practice/Decoder/decoder3to8.v} {1 {vlog -work work -vopt -stats=none {C:/Alishbas folder/Practice/Decoder/decoder3to8.v}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module decoder3to8
+
+Top level modules:
+	decoder3to8
+
+} {} {}} {C:/Alishbas folder/Practice/Decoder/decoder4to16_tb.sv} {1 {vlog -work work -vopt -sv -stats=none {C:/Alishbas folder/Practice/Decoder/decoder4to16_tb.sv}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module decoder4to16_tb
+
+Top level modules:
+	decoder4to16_tb
+
+} {} {}} {C:/Alishbas folder/Practice/Decoder/decoder4to16.v} {1 {vlog -work work -vopt -stats=none {C:/Alishbas folder/Practice/Decoder/decoder4to16.v}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module decoder4to16
+
+Top level modules:
+	decoder4to16
+
+} {} {}} {C:/Alishbas folder/Practice/Decoder/decoder3to8_tb.sv} {1 {vlog -work work -vopt -sv -stats=none {C:/Alishbas folder/Practice/Decoder/decoder3to8_tb.sv}
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module decoder3to8_tb
+
+Top level modules:
+	decoder3to8_tb
+
+} {} {}}
